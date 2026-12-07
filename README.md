@@ -26,3 +26,4 @@ https://emnabenamar41.github.io/emna_ben_amar_jeu_memory/
 - Organiser le code dans des fichiers séparés.
 - Tester le jeu et corriger les erreurs.
 - Suivre les étapes de publication sur GitHub Pages.
+- 
