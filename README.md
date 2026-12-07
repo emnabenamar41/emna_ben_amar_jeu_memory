@@ -10,10 +10,10 @@ Jeu Memory développé avec HTML, CSS et JavaScript.
 - Retrouver les paires identiques.
 - Jouer à un jeu de mémoire simple et amusant.
 
+ 
 ## Lien du jeu
+https://emnabenamar41.github.io/emna_ben_amar_jeu_memory/
 
-[ry
-](https://emnabenamar41.github.io/emna_ben_amar_jeu_memory/)](https://emnabenamar41.github.io/emna_ben_amar_jeu_memory/)
 ## Ce que j'ai appris
 
 - Utiliser HTML pour structurer une page web.
