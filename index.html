@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🧠 Memory Game</h1>
+            <p>Find all matching pairs!</p>
+        </header>
+
+        <!-- Game Information -->
+        <div class="game-info">
+
+            <div class="info-box">
+                <span>Moves</span>
+                <h2 id="moves">0</h2>
+            </div>
+
+            <div class="info-box">
+                <span>Time</span>
+                <h2 id="timer">00:00</h2>
+            </div>
+
+            <div class="info-box">
+                <span>Pairs</span>
+                <h2 id="pairs">0 / 4</h2>
+            </div>
+
+        </div>
+
+        <!-- Level Selection -->
+        <div class="controls">
+
+            <label for="level">Choose Level:</label>
+
+            <select id="level">
+                <option value="easy">Easy (4 Pairs)</option>
+                <option value="medium">Medium (6 Pairs)</option>
+                <option value="hard">Hard (8 Pairs)</option>
+            </select>
+
+            <button id="restartBtn">🔄 Restart</button>
+
+        </div>
+
+        <!-- Cards -->
+        <div class="game-board" id="gameBoard"></div>
+
+        <!-- Message -->
+        <div id="message"></div>
+
+        <!-- Best Scores -->
+        <div class="score-section">
+
+            <h2>🏆 Best Scores</h2>
+
+            <div id="bestScores"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
