@@ -16,10 +16,10 @@ https://emnabenamar41.github.io/emna_ben_amar_jeu_memory/
 
 ## Ce que j'ai appris
 
-- Utiliser HTML pour organiser la structure d’une page web.
-- Utiliser CSS pour améliorer le design et la mise en forme.
-- Utiliser JavaScript pour rendre la page interactive.
-- Utiliser GitHub pour publier un projet.
+- Utiliser HTML pour structurer une page web.
+- Utiliser CSS pour personnaliser le design.
+- Utiliser JavaScript pour ajouter de l'interactivité.
+- Utiliser GitHub pour publier un projet. 
 
 ## Difficultés rencontrées
 
